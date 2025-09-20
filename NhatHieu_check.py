@@ -1,0 +1,16 @@
+import numpy, tensorflow, keras, cv2, matplotlib, pandas, scipy, PIL, sklearn
+
+print("="*45)
+print("{:<20} {:<15}".format("Package", "Version"))
+print("="*45)
+print("{:<20} {:<15}".format("numpy", numpy.__version__))
+print("{:<20} {:<15}".format("tensorflow", tensorflow.__version__))
+print("{:<20} {:<15}".format("keras", keras.__version__))
+print("{:<20} {:<15}".format("opencv-python (cv2)", cv2.__version__))
+print("{:<20} {:<15}".format("matplotlib", matplotlib.__version__))
+print("{:<20} {:<15}".format("pandas", pandas.__version__))
+print("{:<20} {:<15}".format("scipy", scipy.__version__))
+print("{:<20} {:<15}".format("Pillow (PIL)", PIL.__version__))
+print("{:<20} {:<15}".format("scikit-learn", sklearn.__version__))
+print("="*45)
+print("All packages are installed and their versions are displayed above.")
